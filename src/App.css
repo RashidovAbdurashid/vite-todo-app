@@ -51,7 +51,14 @@ h1 {
   transition: 0.3s;
 }
 
-.todo-list li.completed span {
+.todo-list {
+  text-decoration: line-through;
+  color: #888;
+}
+
+
+
+li {
   text-decoration: line-through;
   color: #888;
 }
